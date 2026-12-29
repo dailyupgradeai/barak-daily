@@ -18,249 +18,218 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Barak Daily","url":"https://barakdaily.com/","inLanguage":"en-IN"}</script>
 <link rel="icon" href="logo.jpg">
 <style>
-:root{--teal:#07332f;--teal2:#0b4f47;--gold:#c9962c;--gold2:#e8c877;--red:#b42318;--ink:#171512;--muted:#5c574d;--paper:#fffdf7;--cream:#f6f0df;--line:#e4dbc6;--shadow:0 10px 30px rgba(7,51,47,.10)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(180deg,#f3ecd9 0,#fffdf7 340px,#fbf8ef 100%);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-::selection{background:var(--gold2)}
-.topbar{background:var(--teal);color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:12.5px;letter-spacing:.4px;padding:8px max(16px,calc((100% - 1180px)/2));display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;text-transform:uppercase}
-.topbar span:first-child{color:var(--gold2);font-weight:700}
-.masthead{text-align:center;padding:34px 16px 22px;border-bottom:1px solid var(--teal);box-shadow:inset 0 -5px 0 var(--paper),inset 0 -7px 0 var(--gold);background:radial-gradient(ellipse at center,rgba(201,150,44,.14),transparent 62%)}
-.masthead h1{font-size:clamp(48px,10vw,96px);letter-spacing:2px;color:var(--teal);line-height:.95;font-weight:900;text-shadow:0 2px 0 rgba(201,150,44,.25)}
+:root{--teal:#06302b;--teal2:#0b4f47;--gold:#b8861f;--gold2:#e8c877;--red:#a91f16;--ink:#161410;--muted:#625c4f;--paper:#fffdf7;--cream:#f7f1e0;--line:#ddd2b8;--shadow:0 14px 36px rgba(6,48,43,.10)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',Times,serif;color:var(--ink);background:linear-gradient(180deg,#efe6cd 0,#fffdf7 380px,#fbf7ec 100%);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}::selection{background:var(--gold2)}
+.sans,.topbar,.edition,nav,.ticker,.kicker,.meta,.readmore,.sec,.box h3,.badge,footer,.btn{font-family:Arial,Helvetica,sans-serif}
+.topbar{background:var(--teal);color:#e9f2ef;font-size:11.5px;letter-spacing:1.1px;text-transform:uppercase;padding:8px max(16px,calc((100% - 1200px)/2));display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px 20px}
+.topbar b{color:var(--gold2)}
+.masthead{max-width:1200px;margin:0 auto;text-align:center;padding:30px 16px 18px;background:radial-gradient(ellipse at 50% 0,rgba(184,134,31,.16),transparent 64%)}
+.masthead h1{font-size:clamp(52px,11vw,104px);line-height:.92;letter-spacing:.04em;font-weight:900;color:var(--teal)}
 .masthead h1 span{color:var(--gold)}
-.tagline{font-style:italic;color:#3d382e;margin-top:10px;font-size:clamp(16px,2.6vw,21px);letter-spacing:.3px}
-.tagline:before,.tagline:after{content:" — ";color:var(--gold)}
-.dateline{font-family:Arial,Helvetica,sans-serif;font-size:12.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);margin-top:10px}
-nav{background:linear-gradient(180deg,var(--teal2),var(--teal));color:#fff;font-family:Arial,Helvetica,sans-serif;position:sticky;top:0;z-index:50;box-shadow:0 6px 18px rgba(7,51,47,.28);border-bottom:3px solid var(--gold)}
-nav ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;max-width:1180px;margin:0 auto}
-nav a{display:block;padding:13px 15px;font-size:13.5px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;transition:background .15s,color .15s}
+.tagline{font-style:italic;font-size:clamp(17px,2.6vw,22px);margin-top:12px;color:#373226}
+.edition{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:3px double var(--teal);border-bottom:1px solid var(--teal);margin-top:18px;padding:9px 2px;font-size:11.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.edition b{color:var(--red)}
+nav{background:linear-gradient(180deg,var(--teal2),var(--teal));color:#fff;position:sticky;top:0;z-index:50;border-bottom:3px solid var(--gold);box-shadow:0 8px 20px rgba(6,48,43,.25)}
+nav ul{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;max-width:1200px;margin:0 auto}
+nav a{display:block;padding:13px 14px;font-size:12.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
 nav a:hover{background:var(--gold);color:var(--teal)}
-.ticker{background:linear-gradient(90deg,var(--red) 0,var(--red) 118px,#f3d98b 118px,var(--gold2));color:#201a08;font-family:Arial,Helvetica,sans-serif;font-size:14.5px;line-height:1.45;padding:11px max(16px,calc((100% - 1180px)/2)) 11px max(134px,calc((100% - 1180px)/2 + 134px));font-weight:700;position:relative}
-.ticker:before{content:"BREAKING";position:absolute;left:max(16px,calc((100% - 1180px)/2));top:50%;transform:translateY(-50%);color:#fff;font-size:12px;letter-spacing:1.5px}
-.wrap{max-width:1180px;margin:0 auto;padding:30px 18px 10px}
-.grid{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(280px,1fr);gap:34px;align-items:start}
-.kicker{font-family:Arial,Helvetica,sans-serif;font-size:11.5px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--red)}
-.lead{background:var(--paper);border:1px solid var(--line);border-top:7px solid var(--teal);box-shadow:var(--shadow);padding:clamp(22px,4vw,42px);position:relative}
-.lead:before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,150,44,.35);pointer-events:none}
-.lead h2{font-size:clamp(32px,5.2vw,54px);line-height:1.06;margin:12px 0 14px;letter-spacing:-.5px;color:#100f0c}
-.lead p{font-size:17.5px;line-height:1.72;color:#332f27;margin-bottom:14px}
-.lead p:nth-of-type(3):first-letter{font-size:54px;line-height:.85;float:left;padding:4px 10px 0 0;color:var(--teal);font-weight:900}
-.meta{font-family:Arial,Helvetica,sans-serif;font-size:12.5px;line-height:1.5;color:#7a7365;margin-bottom:14px}
-.lead .meta{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0;text-transform:uppercase;letter-spacing:.6px}
-.readmore{font-family:Arial,Helvetica,sans-serif;font-weight:800;color:var(--teal);border-bottom:3px solid var(--gold);padding-bottom:2px}
-.readmore:hover{color:var(--red)}
-h3.sec{font-family:Arial,Helvetica,sans-serif;font-size:19px;text-transform:uppercase;letter-spacing:2px;color:#fff;background:linear-gradient(90deg,var(--teal),var(--teal2) 70%,transparent);padding:11px 14px;margin:38px 0 18px;border-left:7px solid var(--gold);scroll-margin-top:64px}
-.card{background:rgba(255,253,247,.92);border:1px solid var(--line);border-left:5px solid var(--gold);box-shadow:0 4px 16px rgba(7,51,47,.06);padding:18px 20px;margin-bottom:14px;transition:transform .15s,box-shadow .15s}
-.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(7,51,47,.12)}
-.card h4{font-size:clamp(20px,2.6vw,25px);line-height:1.25;margin:7px 0 8px}
-.card h4 a:hover{color:var(--teal2);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
-.card p{font-size:15.5px;line-height:1.62;color:#454037}
-.card .meta{margin:10px 0 0}
-.side{position:sticky;top:68px}
-.side .box{background:linear-gradient(180deg,#fffdf7,var(--cream));border:1px solid var(--line);border-top:5px solid var(--gold);box-shadow:var(--shadow);padding:20px;margin-bottom:22px;scroll-margin-top:68px}
-.side h3{font-family:Arial,Helvetica,sans-serif;font-size:15px;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);border-bottom:2px solid var(--gold);padding-bottom:9px;margin-bottom:14px}
-.side li{margin:0 0 12px 18px;font-size:15.5px;line-height:1.5}
-.side li::marker{color:var(--red)}
-.weather{font-family:Arial,Helvetica,sans-serif;text-align:center;background:linear-gradient(160deg,var(--teal),var(--teal2))!important;color:#eef6f3}
-.weather h3{color:#fff}
-.weather .temp{font-size:58px;font-weight:900;color:var(--gold2);line-height:1.1}
-.weather p{line-height:1.7;font-size:14.5px}
-.jobs li{margin-bottom:14px}
-.jobs b{display:inline-block;background:var(--red);color:#fff;padding:4px 9px;border-radius:3px;font-family:Arial,Helvetica,sans-serif;font-size:11.5px;letter-spacing:.8px}
-footer{background:linear-gradient(180deg,var(--teal2),var(--teal));color:#d8e6e3;font-family:Arial,Helvetica,sans-serif;margin-top:48px;padding:38px 18px;text-align:center;font-size:14px;line-height:2;border-top:5px solid var(--gold)}
-footer a{color:var(--gold2);font-weight:700}
-footer a:hover{text-decoration:underline}
-.adbox{border:2px dashed var(--gold);background:var(--cream);text-align:center;padding:28px 20px;font-family:Arial,Helvetica,sans-serif;color:#555;margin:30px 0;line-height:1.7}
-.adbox b{color:var(--teal);font-size:20px}
-@media(max-width:860px){.grid{grid-template-columns:1fr}.side{position:static}}
-@media(max-width:640px){
- .topbar{justify-content:center;text-align:center;font-size:11.5px}
- .masthead{padding:26px 10px 18px}.masthead h1{letter-spacing:1px}
- nav ul{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
- nav ul::-webkit-scrollbar{display:none}nav li{flex:0 0 auto}nav a{padding:12px 13px;font-size:12.5px}
- .ticker{font-size:13.5px;padding:34px 14px 12px;background:linear-gradient(180deg,var(--red) 0,var(--red) 28px,var(--gold2) 28px)}
- .ticker:before{left:14px;top:14px}
- .wrap{padding:20px 12px 6px}.lead{padding:22px 18px}.lead p{font-size:16.5px}
- .card{padding:16px}h3.sec{font-size:16px;letter-spacing:1.4px;margin-top:30px}
+.ticker{max-width:1200px;margin:18px auto 0;background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--red);box-shadow:var(--shadow);display:flex;gap:16px;align-items:center;padding:13px 18px;font-size:14.5px;line-height:1.5;font-weight:700}
+.ticker b{background:var(--red);color:#fff;padding:6px 10px;font-size:11px;letter-spacing:1.6px;white-space:nowrap}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 18px 8px}
+.front{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(300px,1fr);gap:34px;align-items:start}
+.kicker{font-size:11px;font-weight:900;letter-spacing:1.9px;text-transform:uppercase;color:var(--red)}
+.meta{font-size:12px;line-height:1.55;color:#7b7464}
+.readmore{font-weight:900;color:var(--teal);border-bottom:3px solid var(--gold);padding-bottom:2px}.readmore:hover{color:var(--red)}
+.lead{background:var(--paper);border:1px solid var(--line);border-top:8px solid var(--teal);box-shadow:var(--shadow);padding:clamp(24px,4vw,44px);position:relative}
+.lead:before{content:"";position:absolute;inset:9px;border:1px solid rgba(184,134,31,.35);pointer-events:none}
+.lead h2{font-size:clamp(34px,5.4vw,58px);line-height:1.04;letter-spacing:-.02em;margin:13px 0 15px}
+.lead .standfirst{font-size:clamp(18px,2.4vw,21px);line-height:1.55;color:#3c372c;font-style:italic}
+.lead .meta{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:18px 0;text-transform:uppercase;letter-spacing:.7px}
+.lead p.body{font-size:17.5px;line-height:1.75;color:#302c24;margin-bottom:15px}
+.lead p.body:first-of-type::first-letter{font-size:58px;line-height:.82;float:left;padding:5px 11px 0 0;color:var(--teal);font-weight:900}
+.rail{display:grid;gap:18px}
+.box{background:linear-gradient(180deg,var(--paper),var(--cream));border:1px solid var(--line);border-top:5px solid var(--gold);box-shadow:var(--shadow);padding:20px;scroll-margin-top:70px}
+.box h3{font-size:14px;letter-spacing:1.8px;text-transform:uppercase;color:var(--teal);border-bottom:2px solid var(--gold);padding-bottom:10px;margin-bottom:6px}
+.rail-item{padding:14px 0;border-bottom:1px solid var(--line)}.rail-item:last-child{border-bottom:0;padding-bottom:2px}
+.rail-item h4{font-size:20px;line-height:1.28;margin:6px 0 7px}.rail-item h4 a:hover,.card h4 a:hover{color:var(--teal2);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.rail-item p{font-size:15px;line-height:1.6;color:#474237}
+.weather{background:linear-gradient(155deg,var(--teal),var(--teal2));color:#edf6f3;text-align:center}
+.weather h3{color:#fff}.weather .temp{font-family:Arial,Helvetica,sans-serif;font-size:62px;font-weight:900;line-height:1.05;color:var(--gold2)}
+.weather p{font-family:Arial,Helvetica,sans-serif;font-size:14.5px;line-height:1.75}
+.mostread{list-style:none;counter-reset:mr}.mostread li{counter-increment:mr;display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.45;font-weight:700}
+.mostread li:last-child{border-bottom:0}.mostread li:before{content:counter(mr);font-family:Arial,Helvetica,sans-serif;font-size:28px;line-height:1;font-weight:900;color:var(--gold)}
+.opinion{background:var(--teal);color:#eef6f3;border-top-color:var(--gold)}.opinion h3{color:var(--gold2)}
+.opinion h4{font-size:25px;line-height:1.25;margin:12px 0 10px}.opinion p{font-size:16px;line-height:1.7;color:#dbe9e5;margin-bottom:12px}
+.opinion .meta{color:#b9cdc8}
+.sec{font-size:18px;letter-spacing:2.2px;text-transform:uppercase;color:#fff;background:linear-gradient(90deg,var(--teal),var(--teal2) 72%,transparent);border-left:7px solid var(--gold);padding:12px 15px;margin:40px 0 18px;scroll-margin-top:66px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:rgba(255,253,247,.96);border:1px solid var(--line);border-left:5px solid var(--gold);box-shadow:0 5px 18px rgba(6,48,43,.06);padding:19px 20px;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(6,48,43,.12)}
+.card h4{font-size:clamp(20px,2.5vw,25px);line-height:1.27;margin:8px 0 9px}
+.card p{font-size:15.5px;line-height:1.65;color:#454037}.card .meta{margin-top:11px}
+.card.wide{grid-column:1/-1}
+.jobs{list-style:none}.badge{display:inline-block;background:var(--red);color:#fff;padding:4px 9px;border-radius:3px;font-size:11px;font-weight:800;letter-spacing:.8px}
+.adbox{border:2px dashed var(--gold);background:var(--cream);text-align:center;padding:30px 20px;font-family:Arial,Helvetica,sans-serif;color:#514b3d;margin:34px 0 4px;line-height:1.75}
+.adbox b{display:block;color:var(--teal);font-size:21px;margin-bottom:5px}
+.engage{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.engage .box{box-shadow:none}.engage h4{font-size:27px;line-height:1.25;margin:10px 0}.engage p{font-size:16px;line-height:1.7;color:#474237;margin-bottom:16px}
+.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:900;letter-spacing:.6px;padding:12px 18px;border-bottom:4px solid var(--gold)}
+.btn:hover{background:var(--teal2)}
+footer{background:linear-gradient(180deg,var(--teal2),var(--teal));color:#d8e6e3;margin-top:52px;padding:40px 18px;text-align:center;font-size:14px;line-height:2;border-top:5px solid var(--gold)}
+footer .brand{color:#fff;font-family:Georgia,serif;font-size:26px;font-weight:900;letter-spacing:2px}
+footer a{color:var(--gold2);font-weight:800}footer a:hover{text-decoration:underline}
+@media(max-width:900px){.front{grid-template-columns:1fr}.rail{grid-template-columns:1fr 1fr}.weather{grid-column:1/-1}}
+@media(max-width:680px){
+ .topbar{justify-content:center;text-align:center}.masthead{padding-top:24px}.edition{justify-content:center;text-align:center}
+ nav ul{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav li{flex:0 0 auto}nav a{padding:12px 13px}
+ .ticker{margin:14px 12px 0;align-items:flex-start;flex-direction:column;gap:9px;padding:14px}
+ .wrap{padding:20px 12px 4px}.lead{padding:24px 19px}.lead p.body{font-size:16.5px}
+ .rail,.cards,.engage{grid-template-columns:1fr}.card.wide{grid-column:auto}.sec{font-size:15px;letter-spacing:1.5px;margin-top:32px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
 </style>
 </head>
 <body>
-<div class="topbar"><span>Silchar | Hailakandi | Sribhumi</span><span id="today">Tuesday, 29 December 2026</span><span>Silchar 22°C, Clear Evening</span></div>
+<div class="topbar"><span><b>Silchar</b> | Hailakandi | Sribhumi</span><span>Barak Valley, Assam</span><span>Silchar 22°C, Clear Evening</span></div>
+
 <header class="masthead">
 <h1>BARAK <span>DAILY</span></h1>
 <p class="tagline">Your Valley. Your Voice.</p>
-<p class="dateline">Barak Valley's own daily newspaper online. News, jobs and notices, every morning.</p>
+<div class="edition"><span id="today">Tuesday, 29 December 2026</span><span><b>Evening Edition</b></span><span>Silchar Edition</span><span>Editor: Barak Daily</span></div>
 </header>
-<nav><ul>
-<li><a href="#top">Top News</a></li>
-<li><a href="#silchar">Silchar</a></li>
-<li><a href="#hailakandi">Hailakandi</a></li>
-<li><a href="#sribhumi">Sribhumi</a></li>
-<li><a href="#assam">Assam</a></li>
-<li><a href="#india">India</a></li>
-<li><a href="#jobs">Jobs</a></li>
-<li><a href="#notices">Notices</a></li>
-<li><a href="#weather">Weather</a></li>
+
+<nav aria-label="Sections"><ul>
+<li><a href="#top">Top News</a></li><li><a href="#silchar">Silchar</a></li><li><a href="#hailakandi">Hailakandi</a></li><li><a href="#sribhumi">Sribhumi</a></li><li><a href="#assam">Assam</a></li><li><a href="#india">India</a></li><li><a href="#jobs">Jobs</a></li><li><a href="#notices">Notices</a></li><li><a href="#weather">Weather</a></li>
 </ul></nav>
-<div class="ticker">EVENING UPDATE: Hailakandi gathering restrictions stay in force amid eviction notice protests; Assam Rifles 354-post form reopens, last date 18 January.</div>
+
+<div class="ticker"><b>Breaking</b><span>EVENING UPDATE: Hailakandi gathering restrictions stay in force amid eviction notice protests; Assam Rifles 354-post form reopens, last date 18 January.</span></div>
+
 <main class="wrap">
-<div class="grid">
-<div>
+<section class="front" aria-label="Front page">
 <article class="lead" id="top">
-<p class="kicker">Top News | Silchar</p>
+<p class="kicker">Lead Story | Top News | Silchar</p>
 <h2>Rs 7.85 Crore Silchar Civic Body Case: Hailakandi ADC Arrested, SIT Probe Widens</h2>
+<p class="standfirst">The investigation into alleged financial irregularities at the Silchar Municipal Corporation has widened, with a senior district officer now in police custody.</p>
 <p class="meta">Barak Daily Desk | 29 December 2026 | Source: Assam Tribune, Times of India, Sentinel Assam, Barak Bani</p>
-<p>SILCHAR: The alleged Rs 7.85 crore financial irregularities case at the Silchar Municipal Corporation has taken a major turn. The Special Investigation Team (SIT) of Cachar Police has arrested Van Lal Limpuia Nampui, Additional District Commissioner of Hailakandi, who earlier served as Executive Officer of the Silchar Municipal Corporation.</p>
-<p>His arrest follows the earlier arrest of suspended Accounts Superintendent Raju Dey. An Accountant General audit had reportedly flagged cheques worth nearly Rs 7.86 crore linked to 14th and 15th Finance Commission grants. A court has granted the SIT four days of police remand of the arrested officer for further investigation, according to Barak Bani. Police say more arrests are likely as the investigation continues. These are allegations under investigation, and the accused are entitled to a fair trial.</p>
+<p class="body">SILCHAR: The alleged Rs 7.85 crore financial irregularities case at the Silchar Municipal Corporation has taken a major turn. The Special Investigation Team (SIT) of Cachar Police has arrested Van Lal Limpuia Nampui, Additional District Commissioner of Hailakandi, who earlier served as Executive Officer of the Silchar Municipal Corporation.</p>
+<p class="body">His arrest follows the earlier arrest of suspended Accounts Superintendent Raju Dey. An Accountant General audit had reportedly flagged cheques worth nearly Rs 7.86 crore linked to 14th and 15th Finance Commission grants. A court has granted the SIT four days of police remand of the arrested officer for further investigation, according to Barak Bani. Police say more arrests are likely as the investigation continues. These are allegations under investigation, and the accused are entitled to a fair trial.</p>
 <p><a class="readmore" href="articles/silchar-municipal-corporation-case.html">Read the full story</a></p>
 </article>
 
-<h3 class="sec" id="trending">Trending in Barak Valley</h3>
-<article class="card">
+<aside class="rail" aria-label="Top stories and weather">
+<div class="box">
+<h3>Top Stories</h3>
+<article class="rail-item">
 <p class="kicker">Sribhumi | Trending</p>
 <h4><a href="articles/sribhumi-man-missing-silchar-medical-college.html">Sribhumi: Man Goes Missing During Treatment Visit to Silchar Medical College</a></h4>
 <p>SILCHAR: A man from Sribhumi district who travelled to Silchar Medical College and Hospital for treatment has gone missing, and his family has lodged a missing person complaint. A video said to show him near the hospital entrance has gone viral on social media.</p>
 <p class="meta">29 December 2026 | Source: India Today NE</p>
 </article>
-<article class="card">
+<article class="rail-item">
 <p class="kicker">Assam Jobs | Trending</p>
 <h4>Assam Jobs: KAAC Teacher and Guwahati Refinery Apprentice Last Date 31 December</h4>
 <p>GUWAHATI: KAAC has 131 Assistant Teacher posts and Guwahati Refinery has apprentice seats, both closing on 31 December 2026. GMC Office Assistant posts close on 11 January and APGCL Assistant Accounts Officer posts through APSC close on 20 January. Confirm details from the official notification before applying.</p>
 <p class="meta">29 December 2026 | Source: Assam job notifications</p>
 </article>
-<h3 class="sec" id="hailakandi">Hailakandi</h3>
-<article class="card">
-<p class="kicker">Hailakandi | District Order</p>
-<h4>Hailakandi: Gathering Restrictions Stay in Force as 1,049 Families Oppose Eviction Notices</h4>
-<p>HAILAKANDI: The district administration has imposed prohibitory orders across Hailakandi amid opposition to eviction notices served to 1,049 families in the Bilaipur-Dhalcherra forest areas. Under Section 163 of the Bharatiya Nagarik Suraksha Sanhita, gatherings of five or more people, processions, rallies and public meetings need prior permission until further notice. Residents and local representatives at a citizens meeting urged the authorities to reconsider, raising concerns about rehabilitation and school examinations. The administration says the order is needed to maintain public peace and law and order.</p>
-<p class="meta">29 December 2026 | Source: Assam Tribune</p>
-</article>
-<article class="card">
-<p class="kicker">Hailakandi</p>
-<h4>Barak Valley Demands Justice in Hailakandi Case, Protests Block NH-6</h4>
-<p>Protests continued across Barak Valley after the alleged rape and murder of a 16-year-old girl in Hailakandi district. Police have arrested three teenagers and formed an SIT. Demonstrators blocked National Highway-6 for two days demanding a fast-track trial. Barak Daily does not name the victim, as required by law.</p>
-<p class="meta">29 December 2026 | Source: Northeast Connect and national reports</p>
-</article>
-<article class="card">
-<p class="kicker">Hailakandi Jobs</p>
-<h4>DC Hailakandi Recruitment: 15 Posts Open</h4>
-<p>District Commissioner Hailakandi has invited applications for 15 posts including Accountant and Data Analyst. Candidates should read the official notification for eligibility and last date before applying.</p>
-<p class="meta">Source: Assam job notifications, 29 December 2026</p>
-</article>
-
-<h3 class="sec" id="silchar">Silchar and Cachar</h3>
-<article class="card">
-<p class="kicker">Silchar</p>
-<h4>Census 2027: Supervisory Circle Work Begins in Silchar</h4>
-<p>Preparations for the Population Enumeration are moving ahead in the Silchar Municipal Corporation area. Enumerators and supervisors are being trained. Residents can contact their local ward office for details of their enumeration block.</p>
-<p class="meta">Barak Daily Desk | 29 December 2026</p>
-</article>
-<article class="card">
-<p class="kicker">Weather</p>
-<h4>Silchar Weather: Clear 22°C This Evening, Sunny 28°C Tomorrow</h4>
-<p>SILCHAR: The evening is clear at 22°C with humidity at 82 percent, and the night temperature will fall to 15°C. Tomorrow, 30 December, will be sunny with a high of 28°C and a low of 15°C. Morning fog is possible, so drive carefully.</p>
-<p class="meta">Source: Weather.com, 29 December 2026</p>
-</article>
-
-<h3 class="sec" id="sribhumi">Sribhumi</h3>
-<article class="card">
-<p class="kicker">Sribhumi</p>
-<h4>Karimganj to Sribhumi: A New Name, the Same Identity</h4>
-<p>Karimganj district is now Sribhumi. The new name is being used in government records, signboards and addresses. Barak Daily will bring you every major update from Sribhumi.</p>
-<p class="meta">Barak Daily Desk | 29 December 2026</p>
-</article>
-
-<div class="adbox">
-<b>Advertise Your Business on Barak Daily</b><br>
-Coaching institutes, clinics, hotels, shops and wedding services can reach customers across Silchar, Hailakandi and Sribhumi directly.<br>
-<a class="readmore" href="contact.html">Advertise with us</a>
 </div>
 
-<h3 class="sec" id="assam">Assam News</h3>
-<article class="card"><p class="kicker">Assam | Guwahati</p>
-<h4>Guwahati: NABARD and IIT Guwahati Launch Rs 2.75 Crore Fund for Rural Startups</h4>
-<p>GUWAHATI: NABARD has partnered with IIT Guwahati to set up a Rs 2.75 crore fund for rural and agribusiness startups in Assam and the Northeast.</p>
-<p class="meta">29 December 2026 | Source: Indian Startup News reports</p></article>
-<article class="card"><p class="kicker">Assam | Golaghat</p>
-<h4>Golaghat: Sati Sadhani University Gets New Campus, Assam AI Mission Planned</h4>
-<p>GOLAGHAT: The new building of Birangana Sati Sadhani Rajyik Vishwavidyalaya was inaugurated in Golaghat, with more funds announced and an Assam AI Mission planned in the next Budget.</p>
-<p class="meta">29 December 2026 | Source: Assam news reports</p></article>
-<article class="card"><p class="kicker">Assam | Guwahati</p>
-<h4>Guwahati: New Year Night Checks, Rs 300 Fine for Spitting in Public</h4>
-<p>GUWAHATI: Police, Transport and Excise teams are running late-night vehicle and drunk-driving checks ahead of New Year. GMC has also announced an immediate Rs 300 fine for spitting in public places.</p>
-<p class="meta">29 December 2026 | Source: Sentinel Assam</p></article>
-
-<h3 class="sec" id="india">India News</h3>
-<article class="card"><p class="kicker">India | Parliament</p>
-<h4>New Delhi: Parliament Clears GST Amendment Bills, Railways Bill Passed</h4>
-<p>NEW DELHI: Parliament has cleared three GST amendment bills, and the Rajya Sabha has passed the Railways (Amendment) Bill, 2026, which also creates a legal framework for high-speed rail.</p>
-<p class="meta">29 December 2026 | Source: National news reports</p></article>
-<article class="card"><p class="kicker">India | ISRO</p>
-<h4>Bengaluru: Gaganyaan G1 Orbital Module Completes Environmental Tests</h4>
-<p>BENGALURU: ISRO has said the Orbital Module for the Gaganyaan G1 mission successfully completed its environmental tests at the UR Rao Satellite Centre.</p>
-<p class="meta">29 December 2026 | Source: ISRO via national reports</p></article>
-<article class="card"><p class="kicker">India | Markets</p>
-<h4>Mumbai: Sensex Closes Higher at 82,519, Nifty Gains</h4>
-<p>MUMBAI: The Sensex recovered to close at 82,519, rising 0.41 percent, while the Nifty gained 0.44 percent after a weak start.</p>
-<p class="meta">29 December 2026 | Source: Market reports</p></article>
-
-<h3 class="sec" id="jobs">Jobs and Exams</h3>
-<ul class="jobs" style="list-style:none">
-<li class="card"><b>NEW | FORM REOPENED | LAST DATE 18 JAN</b><h4>Assam Rifles Technical and Tradesman Recruitment, 354 Posts</h4><p>Group C posts in 17 trades for eligible male candidates. Online application reopened on 29 December 2026 and closes on 18 January 2027. Confirm trade-wise eligibility on the official Assam Rifles website before applying. Source: Assam Rifles notification reports</p></li>
-<li class="card"><b>NEW | APPLY FROM 29 DEC | LAST DATE 12 JAN</b><h4>OICL Administrative Officer Recruitment, 596 Posts</h4><p>200 Generalist and 396 Specialist Officer posts at Oriental Insurance Company Limited. Online application opened on 29 December 2026, last date 12 January 2027. Confirm eligibility from the detailed official notification. Source: Times of India, Economic Times</p></li>
-<li class="card"><b>NEW | LAST DATE 11 JAN</b><h4>Indian Navy 10+2 Cadet Entry Scheme 2027, 60 Posts</h4><p>B.Tech Cadet Entry, Permanent Commission, July 2027 course. Last date 11 January 2027. Source: AssamCareer.com</p></li>
-<li class="card"><b>NEW | LAST DATE 15 JAN</b><h4>DC Hailakandi Recruitment 2027, 15 Posts</h4><p>Accountant, Assistant, Nurse and other posts under Mission Vatsalya. Last date 15 January 2027. Source: AssamCareer.com</p></li>
-<li class="card"><b>NEW | LAST DATE 31 DEC</b><h4>IOCL Apprentice Recruitment, 54 Posts</h4><p>Technician and Trade Apprentice posts at Guwahati and Digboi Refinery. Last dates 31 December 2026 and 1 January 2027. Source: AssamCareer.com</p></li>
-<li class="card"><b>NEW | LAST DATE 30 DEC</b><h4>AVFCCL Recruitment, 2 Executive Posts</h4><p>Senior Officer and Assistant Manager posts, online apply, last date 30 December 2026. Source: AssamCareer.com</p></li>
-<li class="card"><b>NEW | LAST DATE 19 JAN</b><h4>DUIET Assistant Professor, 5 Posts</h4><p>Dibrugarh University Institute of Engineering and Technology, last date 19 January 2027. Source: AssamCareer.com</p></li>
-<li class="card"><b>LAST DATE 31 DEC</b><h4>KAAC Assistant Teacher, 131 Posts</h4><p>131 Lower Primary Assistant Teacher posts. Offline application, last date 31 December 2026.</p></li>
-<li class="card"><b>LAST DATE 31 DEC</b><h4>Guwahati Refinery Apprentices 2026-27</h4><p>Apply for apprentice seats, last date 31 December 2026.</p></li>
-<li class="card"><b>LAST DATE 11 JAN</b><h4>GMC Office Assistant and Multi Purpose Assistant, 27 Posts</h4><p>Apply online, last date 11 January 2027.</p></li>
-<li class="card"><b>LAST DATE 20 JAN</b><h4>APGCL Assistant Accounts Officer via APSC, 12 Posts</h4><p>Apply on the APSC portal, last date 20 January 2027.</p></li>
-<li class="card"><b>LOCAL</b><h4>NIT Silchar Project Associate Recruitment</h4><p>Mechanical Engineering Project Associate post at NIT Silchar. Read the official notification before applying.</p></li>
-</ul>
-<p class="meta">Note: Confirm eligibility and last date from the official notification for every job. Barak Daily charges no fee.</p>
-
-<h3 class="sec" id="notices">Notices</h3>
-<article class="card">
-<h4>Send Your News, Notice or Photo</h4>
-<p>Have news, a school notice, a job vacancy or a good photo from your area? Send it to Barak Daily. Verified news will be published with credit.</p>
-<p><a class="readmore" href="contact.html">Send news</a></p>
-</article>
-</div>
-
-<aside class="side">
 <div class="box weather" id="weather">
 <h3>Silchar Weather</h3>
 <div class="temp">22°C</div>
 <p>Clear Evening | Humidity 82%<br>Tomorrow: Sunny, 28° / 15°C<br>Sunrise 6:02 AM, Sunset 4:40 PM</p>
 </div>
+
 <div class="box">
-<h3>Top Headlines Today</h3>
-<ul>
+<h3>Most Read</h3>
+<ol class="mostread">
 <li>ADC arrested in Silchar Municipal case, SIT probe continues</li>
 <li>Justice demanded in Hailakandi case, protest on NH-6</li>
 <li>Hailakandi gathering restrictions stay in force amid eviction notice protests</li>
 <li>Assam Rifles 354 posts and OICL 596 posts, applications open</li>
 <li>Sunny day in Silchar tomorrow, morning fog possible</li>
-</ul>
-</div>
-<div class="box">
-<h3>Send News</h3>
-<ul>
-<li><a class="readmore" href="contact.html">Send news, notice or photo to Barak Daily</a></li>
-</ul>
+</ol>
 </div>
 </aside>
+</section>
+
+<h3 class="sec" id="silchar">Silchar and Cachar</h3>
+<div class="cards">
+<article class="card"><p class="kicker">Silchar</p><h4>Census 2027: Supervisory Circle Work Begins in Silchar</h4><p>Preparations for the Population Enumeration are moving ahead in the Silchar Municipal Corporation area. Enumerators and supervisors are being trained. Residents can contact their local ward office for details of their enumeration block.</p><p class="meta">Barak Daily Desk | 29 December 2026</p></article>
+<article class="card"><p class="kicker">Weather</p><h4>Silchar Weather: Clear 22°C This Evening, Sunny 28°C Tomorrow</h4><p>SILCHAR: The evening is clear at 22°C with humidity at 82 percent, and the night temperature will fall to 15°C. Tomorrow, 30 December, will be sunny with a high of 28°C and a low of 15°C. Morning fog is possible, so drive carefully.</p><p class="meta">Source: Weather.com, 29 December 2026</p></article>
 </div>
 
+<h3 class="sec" id="hailakandi">Hailakandi</h3>
+<div class="cards">
+<article class="card wide"><p class="kicker">Hailakandi | District Order</p><h4>Hailakandi: Gathering Restrictions Stay in Force as 1,049 Families Oppose Eviction Notices</h4><p>HAILAKANDI: The district administration has imposed prohibitory orders across Hailakandi amid opposition to eviction notices served to 1,049 families in the Bilaipur-Dhalcherra forest areas. Under Section 163 of the Bharatiya Nagarik Suraksha Sanhita, gatherings of five or more people, processions, rallies and public meetings need prior permission until further notice. Residents and local representatives at a citizens meeting urged the authorities to reconsider, raising concerns about rehabilitation and school examinations. The administration says the order is needed to maintain public peace and law and order.</p><p class="meta">29 December 2026 | Source: Assam Tribune</p></article>
+<article class="card"><p class="kicker">Hailakandi</p><h4>Barak Valley Demands Justice in Hailakandi Case, Protests Block NH-6</h4><p>Protests continued across Barak Valley after the alleged rape and murder of a 16-year-old girl in Hailakandi district. Police have arrested three teenagers and formed an SIT. Demonstrators blocked National Highway-6 for two days demanding a fast-track trial. Barak Daily does not name the victim, as required by law.</p><p class="meta">29 December 2026 | Source: Northeast Connect and national reports</p></article>
+<article class="card"><p class="kicker">Hailakandi Jobs</p><h4>DC Hailakandi Recruitment: 15 Posts Open</h4><p>District Commissioner Hailakandi has invited applications for 15 posts including Accountant and Data Analyst. Candidates should read the official notification for eligibility and last date before applying.</p><p class="meta">Source: Assam job notifications, 29 December 2026</p></article>
+</div>
+
+<h3 class="sec" id="sribhumi">Sribhumi</h3>
+<div class="cards">
+<article class="card wide"><p class="kicker">Sribhumi</p><h4>Karimganj to Sribhumi: A New Name, the Same Identity</h4><p>Karimganj district is now Sribhumi. The new name is being used in government records, signboards and addresses. Barak Daily will bring you every major update from Sribhumi.</p><p class="meta">Barak Daily Desk | 29 December 2026</p></article>
+</div>
+
+<div class="adbox"><b>Advertise Your Business on Barak Daily</b>Coaching institutes, clinics, hotels, shops and wedding services can reach customers across Silchar, Hailakandi and Sribhumi directly.<br><a class="readmore" href="contact.html">Advertise with us</a></div>
+
+<h3 class="sec" id="assam">Assam News</h3>
+<div class="cards">
+<article class="card"><p class="kicker">Assam | Guwahati</p><h4>Guwahati: NABARD and IIT Guwahati Launch Rs 2.75 Crore Fund for Rural Startups</h4><p>GUWAHATI: NABARD has partnered with IIT Guwahati to set up a Rs 2.75 crore fund for rural and agribusiness startups in Assam and the Northeast.</p><p class="meta">29 December 2026 | Source: Indian Startup News reports</p></article>
+<article class="card"><p class="kicker">Assam | Golaghat</p><h4>Golaghat: Sati Sadhani University Gets New Campus, Assam AI Mission Planned</h4><p>GOLAGHAT: The new building of Birangana Sati Sadhani Rajyik Vishwavidyalaya was inaugurated in Golaghat, with more funds announced and an Assam AI Mission planned in the next Budget.</p><p class="meta">29 December 2026 | Source: Assam news reports</p></article>
+<article class="card wide"><p class="kicker">Assam | Guwahati</p><h4>Guwahati: New Year Night Checks, Rs 300 Fine for Spitting in Public</h4><p>GUWAHATI: Police, Transport and Excise teams are running late-night vehicle and drunk-driving checks ahead of New Year. GMC has also announced an immediate Rs 300 fine for spitting in public places.</p><p class="meta">29 December 2026 | Source: Sentinel Assam</p></article>
+</div>
+
+<h3 class="sec" id="india">India News</h3>
+<div class="cards">
+<article class="card"><p class="kicker">India | Parliament</p><h4>New Delhi: Parliament Clears GST Amendment Bills, Railways Bill Passed</h4><p>NEW DELHI: Parliament has cleared three GST amendment bills, and the Rajya Sabha has passed the Railways (Amendment) Bill, 2026, which also creates a legal framework for high-speed rail.</p><p class="meta">29 December 2026 | Source: National news reports</p></article>
+<article class="card"><p class="kicker">India | ISRO</p><h4>Bengaluru: Gaganyaan G1 Orbital Module Completes Environmental Tests</h4><p>BENGALURU: ISRO has said the Orbital Module for the Gaganyaan G1 mission successfully completed its environmental tests at the UR Rao Satellite Centre.</p><p class="meta">29 December 2026 | Source: ISRO via national reports</p></article>
+<article class="card wide"><p class="kicker">India | Markets</p><h4>Mumbai: Sensex Closes Higher at 82,519, Nifty Gains</h4><p>MUMBAI: The Sensex recovered to close at 82,519, rising 0.41 percent, while the Nifty gained 0.44 percent after a weak start.</p><p class="meta">29 December 2026 | Source: Market reports</p></article>
+</div>
+
+<h3 class="sec" id="jobs">Jobs and Exams</h3>
+<ul class="jobs cards">
+<li class="card"><span class="badge">NEW | FORM REOPENED | LAST DATE 18 JAN</span><h4>Assam Rifles Technical and Tradesman Recruitment, 354 Posts</h4><p>Group C posts in 17 trades for eligible male candidates. Online application reopened on 29 December 2026 and closes on 18 January 2027. Confirm trade-wise eligibility on the official Assam Rifles website before applying. Source: Assam Rifles notification reports</p></li>
+<li class="card"><span class="badge">NEW | APPLY FROM 29 DEC | LAST DATE 12 JAN</span><h4>OICL Administrative Officer Recruitment, 596 Posts</h4><p>200 Generalist and 396 Specialist Officer posts at Oriental Insurance Company Limited. Online application opened on 29 December 2026, last date 12 January 2027. Confirm eligibility from the detailed official notification. Source: Times of India, Economic Times</p></li>
+<li class="card"><span class="badge">NEW | LAST DATE 11 JAN</span><h4>Indian Navy 10+2 Cadet Entry Scheme 2027, 60 Posts</h4><p>B.Tech Cadet Entry, Permanent Commission, July 2027 course. Last date 11 January 2027. Source: AssamCareer.com</p></li>
+<li class="card"><span class="badge">NEW | LAST DATE 15 JAN</span><h4>DC Hailakandi Recruitment 2027, 15 Posts</h4><p>Accountant, Assistant, Nurse and other posts under Mission Vatsalya. Last date 15 January 2027. Source: AssamCareer.com</p></li>
+<li class="card"><span class="badge">NEW | LAST DATE 31 DEC</span><h4>IOCL Apprentice Recruitment, 54 Posts</h4><p>Technician and Trade Apprentice posts at Guwahati and Digboi Refinery. Last dates 31 December 2026 and 1 January 2027. Source: AssamCareer.com</p></li>
+<li class="card"><span class="badge">NEW | LAST DATE 30 DEC</span><h4>AVFCCL Recruitment, 2 Executive Posts</h4><p>Senior Officer and Assistant Manager posts, online apply, last date 30 December 2026. Source: AssamCareer.com</p></li>
+<li class="card"><span class="badge">NEW | LAST DATE 19 JAN</span><h4>DUIET Assistant Professor, 5 Posts</h4><p>Dibrugarh University Institute of Engineering and Technology, last date 19 January 2027. Source: AssamCareer.com</p></li>
+<li class="card"><span class="badge">LAST DATE 31 DEC</span><h4>KAAC Assistant Teacher, 131 Posts</h4><p>131 Lower Primary Assistant Teacher posts. Offline application, last date 31 December 2026.</p></li>
+<li class="card"><span class="badge">LAST DATE 31 DEC</span><h4>Guwahati Refinery Apprentices 2026-27</h4><p>Apply for apprentice seats, last date 31 December 2026.</p></li>
+<li class="card"><span class="badge">LAST DATE 11 JAN</span><h4>GMC Office Assistant and Multi Purpose Assistant, 27 Posts</h4><p>Apply online, last date 11 January 2027.</p></li>
+<li class="card"><span class="badge">LAST DATE 20 JAN</span><h4>APGCL Assistant Accounts Officer via APSC, 12 Posts</h4><p>Apply on the APSC portal, last date 20 January 2027.</p></li>
+<li class="card"><span class="badge">LOCAL</span><h4>NIT Silchar Project Associate Recruitment</h4><p>Mechanical Engineering Project Associate post at NIT Silchar. Read the official notification before applying.</p></li>
+</ul>
+<p class="meta" style="margin-top:14px">Note: Confirm eligibility and last date from the official notification for every job. Barak Daily charges no fee.</p>
+
+<h3 class="sec" id="notices">Notices</h3>
+<div class="cards">
+<article class="card wide"><p class="kicker">Public Notice</p><h4>Send Your News, Notice or Photo</h4><p>Have news, a school notice, a job vacancy or a good photo from your area? Send it to Barak Daily. Verified news will be published with credit.</p><p style="margin-top:12px"><a class="readmore" href="contact.html">Send news</a></p></article>
+</div>
+
+<section class="engage" aria-label="Editorial and reader services">
+<article class="box opinion">
+<h3>Opinion | Editorial</h3>
+<h4>Neutral reporting is our promise to the Valley</h4>
+<p>Editorial note: Barak Daily reports political and public-interest news with a neutral view and no party favour. Where a matter is disputed, we seek the relevant sides, credit our sources, and mark allegations as allegations until they are proved. If we make an error, we will correct it openly.</p>
+<p class="meta">Editor: Barak Daily</p>
+</article>
+<div class="box">
+<h3>Newsletter and Send News</h3>
+<h4>Start your morning with Barak Valley</h4>
+<p>Get the day's Silchar, Hailakandi and Sribhumi headlines, jobs with last dates, notices and weather from Barak Daily. Have a verified news tip, notice or photo from your area? Send it to the desk for checking and credit.</p>
+<p><a class="btn" href="contact.html">Send news or join updates</a></p>
+<p class="meta" style="margin-top:14px"><a class="readmore" href="contact.html">Contact the Barak Daily desk</a></p>
+</div>
+</section>
 </main>
+
 <footer>
-<p><b style="color:#fff;font-size:20px">BARAK DAILY</b> | Your Valley. Your Voice.</p>
+<p class="brand">BARAK DAILY</p>
+<p>Your Valley. Your Voice.</p>
 <p><a href="about.html">About</a> | <a href="advertise.html">Advertise</a> | <a href="contact.html">Contact</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms</a></p>
 <p>Editor: Barak Daily</p>
 <p>Silchar, Cachar, Assam, India | News and advertising: thedailyupgradeai@gmail.com</p>
