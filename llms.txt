@@ -1,0 +1,25 @@
+# Barak Daily
+
+> Barak Daily is a local news website for Barak Valley, Assam, India. It covers Silchar in Cachar, Hailakandi and Sribhumi first, then Assam news, big India topics, government jobs, exams, notices and weather. Tagline: Your Valley. Your Voice. Editor: Barak Daily. Contact: barakdaily.editor@gmail.com
+
+The main site is in English. A Bengali section carries top Barak Valley news in Bengali. Every big story and job has its own article page with a place-first headline. News is updated through the day, 12 times daily.
+
+## Main pages
+- [Homepage](https://barakdaily.com/): Latest Barak Valley news, top stories, jobs, notices and weather.
+- [Silchar News Today](https://barakdaily.com/silchar-news.html): Latest Silchar and Cachar district updates.
+- [Assam Jobs Today](https://barakdaily.com/assam-jobs.html): Assam government jobs, last dates, admit cards, results and exam routines.
+- [Bengali section](https://barakdaily.com/bn/): Top Barak Valley news in Bengali.
+- [Calendar 2027](https://barakdaily.com/calendar.html): Free 2027 calendar with India and Assam holidays.
+- [Free weekly newsletter](https://barakdaily.beehiiv.com/subscribe): Weekly top Barak Valley news, jobs and weather.
+- [About](https://barakdaily.com/about.html)
+- [Contact](https://barakdaily.com/contact.html)
+
+## Feeds and sitemap
+- [RSS feed](https://barakdaily.com/feed.xml)
+- [Sitemap](https://barakdaily.com/sitemap.xml)
+
+## Coverage order
+1. Barak Valley: Silchar and Cachar, Hailakandi, Sribhumi.
+2. Assam.
+3. India, only big national topics.
+4. Jobs and exams, notices, weather.
