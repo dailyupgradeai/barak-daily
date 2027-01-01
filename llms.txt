@@ -23,3 +23,10 @@ The main site is in English. A Bengali section carries top Barak Valley news in 
 2. Assam.
 3. India, only big national topics.
 4. Jobs and exams, notices, weather.
+
+## Bangla articles
+- [শিলচর: জংশনের ৫০ মিটারের মধ্যে নো পার্কিং, নো ভেন্ডিং](https://barakdaily.com/bn/silchar-no-parking-no-vending-50-metre-junctions-smc.html)
+- [নতুন দিল্লি: ১ জানুয়ারি থেকে এলপিজি সিলিন্ডারের দাম অপরিবর্তিত](https://barakdaily.com/bn/new-delhi-lpg-cylinder-price-unchanged-january-1-2027-atf-cut.html)
+- [গুয়াহাটি: বিশ্ববিদ্যালয়ে টিচিং অ্যাসোসিয়েট পুল, আবেদন ৪ জানুয়ারি পর্যন্ত](https://barakdaily.com/bn/guwahati-university-teaching-associate-pool-recruitment-2027-last-date-january-4.html)
+- [গুয়াহাটি: নতুন বছরের আগে ১৯ জন আইএএস কর্মকর্তার পদোন্নতি](https://barakdaily.com/bn/guwahati-assam-19-ias-officers-promoted-key-posts-new-year-2027.html)
+- [হাইলাকান্দি: সুলতানিছড়ায় ১২ ফুটের মূর্তি](https://barakdaily.com/bn/hailakandi-u-kiang-nangbah-statue-sultanicherra-12-foot.html)
