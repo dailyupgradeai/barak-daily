@@ -17,3 +17,12 @@ All images below are representative unless the place is named in the file descri
 - silchar-rozgar-mela-january-2-2027.jpg: Barak Daily graphic
 - guwahati-baihata-chariali-tezpur-highway-8970-crore-january-2027.jpg: Barak Daily graphic
 - sonitpur-nameri-wetlands-deo-hah-january-2027.jpg: Barak Daily graphic
+- hailakandi-medical-college-construction-january-2027.jpg: Barak Daily graphic
+- guwahati-assam-industrial-investment-24864-crore-january-2027.jpg: Barak Daily graphic
+- guwahati-gmc-recruitment-27-posts-january-2027.jpg: Barak Daily graphic
+- guwahati-assam-large-recruitment-2027-adre-police-education.jpg: Barak Daily graphic
+- new-delhi-railway-reservation-system-2027-booking.jpg: Barak Daily graphic- guwahati-cmaaa-3-february-applications-january-2027.jpg: Barak Daily graphic
+- new-delhi-jee-main-2027-city-change-january-2027.jpg: Barak Daily graphic
+- guwahati-okdiscd-field-investigator-january-2027.jpg: Barak Daily graphic
+- guwahati-tea-auction-turnover-4201-crore-january-2027.jpg: Barak Daily graphic
+- new-delhi-bis-school-shoes-standard-january-2027.jpg: Barak Daily graphic
